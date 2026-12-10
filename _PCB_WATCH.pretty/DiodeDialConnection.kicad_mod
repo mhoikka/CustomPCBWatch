@@ -1,0 +1,89 @@
+(footprint "DiodeDialConnection"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "J3"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "User.1")
+		(hide yes)
+		(uuid "81fd35bf-6c9a-4beb-8091-760a6f299cfd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Conn_01x02"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "User.1")
+		(hide yes)
+		(uuid "188b6c33-b055-4ce6-9ade-00d068c12e07")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "User.1")
+		(hide yes)
+		(uuid "20f9bd39-8022-4903-bd21-8efa48d7381c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "User.1")
+		(hide yes)
+		(uuid "9e93cbf2-f9e7-430d-8fa4-ec92d4728483")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property ki_fp_filters "Connector*:*_1x??_*")
+	(sheetname "/")
+	(sheetfile "CustomPCBWatch.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.75 -3.75)
+		(end 1.75 4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "User.1")
+		(uuid "2535c5d0-e0d3-4439-bed7-1c7adef11f59")
+	)
+	(pad "1" smd roundrect
+		(at 0 -1.75)
+		(size 2 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "c38235e6-4f91-41ab-a07e-7ff4274f8750")
+	)
+	(pad "2" smd roundrect
+		(at 0 2)
+		(size 2 3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "14241380-7e01-4f0b-831b-0cca9bfed3b6")
+	)
+	(embedded_fonts no)
+)

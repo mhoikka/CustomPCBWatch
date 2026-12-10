@@ -1,0 +1,242 @@
+(footprint "LED_AS73220_WRE"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(tags "150040AS73220 ")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "ce979731-203e-4f67-8219-171dbbc2768c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_AS73220_WRE"
+		(at -2.75 1.75 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9f00017f-1972-4e13-a223-a0d4584b5687")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a7b76eda-860e-41c3-8f6d-b190e009f539")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b5d890e5-5fc1-485f-abc0-a9e82ac61632")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.8001 -0.5588)
+		(end 0.8001 -0.5588)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "18377f3d-34f9-4db5-9a2a-c3902cbfd9ed")
+	)
+	(fp_line
+		(start -0.8001 -0.5334)
+		(end -0.8001 -0.5588)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "38c6f9f7-02c1-44b1-b36d-36a565069bc4")
+	)
+	(fp_line
+		(start -0.8001 -0.5334)
+		(end -0.8001 -0.5334)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "89185aa6-763f-4cd8-b013-58a4efd32139")
+	)
+	(fp_line
+		(start -0.8001 0.5334)
+		(end -0.8001 -0.5334)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "63a9208a-b3b9-4de0-8175-e1c30a722901")
+	)
+	(fp_line
+		(start -0.8001 0.5334)
+		(end -0.8001 0.5334)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "455596f1-43d8-4182-b826-0e1b92bedcee")
+	)
+	(fp_line
+		(start -0.8001 0.5588)
+		(end -0.8001 0.5334)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c68cdf0d-c9e8-4b62-8bf8-1462e9a57dac")
+	)
+	(fp_line
+		(start 0.8001 -0.5588)
+		(end 0.8001 -0.5334)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6426b9e1-89e3-4eb8-a0c4-cb7e86af799c")
+	)
+	(fp_line
+		(start 0.8001 -0.5334)
+		(end 0.8001 -0.5334)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "8d937abe-bad9-4d35-9715-6e7b38024c8d")
+	)
+	(fp_line
+		(start 0.8001 -0.5334)
+		(end 0.8001 0.5334)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e5dd4c25-84b4-4777-a46a-d8c5fa0539b1")
+	)
+	(fp_line
+		(start 0.8001 0.5334)
+		(end 0.8001 0.5334)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4c50a311-40c2-44b9-a1e8-d7c94dd5ba8f")
+	)
+	(fp_line
+		(start 0.8001 0.5334)
+		(end 0.8001 0.5588)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "733710ba-90a7-44dc-948b-96025f733059")
+	)
+	(fp_line
+		(start 0.8001 0.5588)
+		(end -0.8001 0.5588)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0b848b9d-a046-4d23-8bd2-4102ebae30c5")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -2.5 -1.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a190bc7b-897a-4f5e-8993-a5a9dcca57f0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.40005 0)
+		(size 0.2921 0.5588)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "69b6de19-5c9e-4f6a-aad6-adac2c6c351b")
+	)
+	(pad "2" smd rect
+		(at 0.40005 0)
+		(size 0.2921 0.5588)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "05869c3f-c987-461a-94f9-1c110b371f79")
+	)
+	(zone
+		(layer "F.Cu")
+		(uuid "62e1b0d6-8e2f-4db1-8c88-5495b35453a0")
+		(hatch full 0.508)
+		(connect_pads
+			(clearance 0)
+		)
+		(min_thickness 0.254)
+		(keepout
+			(tracks not_allowed)
+			(vias not_allowed)
+			(pads allowed)
+			(copperpour not_allowed)
+			(footprints allowed)
+		)
+		(placement
+			(enabled no)
+			(sheetname "")
+		)
+		(fill
+			(thermal_gap 0.508)
+			(thermal_bridge_width 0.508)
+			(island_removal_mode 0)
+		)
+		(polygon
+			(pts
+				(xy -0.2032 -0.254) (xy 0.2032 -0.254) (xy 0.2032 0.254) (xy -0.2032 0.254)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/D_Wurth_WL-SMCC-0402superflat.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
